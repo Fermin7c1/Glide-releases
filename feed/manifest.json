@@ -1,9 +1,9 @@
 {
  "format": 1,
- "version": "2026-12-20T15:35:02Z",
- "file": "community-6d1e39a92ed5a40a.json.gz",
- "sha256": "6d1e39a92ed5a40ac55d325135eeb5f7d0c2b4e87644af534540a530f7b241c6",
- "bytes": 911218,
- "content": "2f77d0acaef1f03231d6755271c14b5dc89289f39cb88e1ca030f8fd3ed5ba3d",
- "notes": 1180
+ "version": "2026-12-20T18:35:01Z",
+ "file": "community-087adf18e900d39a.json.gz",
+ "sha256": "087adf18e900d39aae0952d4a493d465217ff51ca93e3e282c07d4210cdc81f1",
+ "bytes": 915869,
+ "content": "7b8b264bbaaf49b9ba7f4d3125dd9a1626a072ced7ad5f2c0ebc9f95fec93c56",
+ "notes": 1184
 }
